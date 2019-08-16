@@ -1,5 +1,8 @@
 **New**
-- **randomconfigs-1.14.2-1.3.2.3.jar** (randomconfigs-1.14.2-1.3.2.3.jar)
+- **DropperDucts** (DropperDucts-1.0.0.jar)
+- **Extra Pieces Addon** (ep-addon-1.0.0.jar)
+- **OptiFine_1.14.4_HD_U_F3.jar.disabled** (OptiFine_1.14.4_HD_U_F3.jar.disabled)
+- **RandomConfigs** (randomconfigs-1.14-1.3.3.0-fabric.jar)
 - **Sound Reloader** (soundreloader-1.0.1.jar)
 
 **Removed**
@@ -7,6 +10,7 @@
 **Changed/Updated**
 - **Cloth Config v2** (config-2-0.5.2.jar -> config-2-0.5.3.jar)
 - **Fat Experience Orbs** (FatExperienceOrbs-0.0.2.jar -> FatExperienceOrbs-0.0.6.jar)
+- **Infinity Fix** (infinityfix-1.0.4.jar -> infinityfix-1.1.0.jar)
 - **Inventory Sorter** (InventorySorter-1.4.3.jar -> InventorySorter-1.5.3.jar)
 - **Leaf Decay** (leaf-decay-1.0.3.jar -> leaf-decay-1.0.4.jar)
 - **Light Overlay** (LightOverlay-3.3.1.jar -> LightOverlay-3.4.jar)
@@ -55,9 +59,11 @@ Minecraft 1.14.4
 - [Data Loader: data-loader-1.1.0+mc1.14.4.jar](https://www.curseforge.com/minecraft/mc-mods/data-loader)
 - [DeathMaps: deathmaps-1.0.2.jar](https://www.curseforge.com/minecraft/mc-mods/deathmaps)
 - [Disenchanting: Disenchanting-0.8.1+mc1.14.1.jar](https://www.curseforge.com/minecraft/mc-mods/disenchanting)
+- [DropperDucts (Fabric): DropperDucts-1.0.0.jar](https://www.curseforge.com/minecraft/mc-mods/dropperducts)
 - [Giselbaer's Durability Viewer: durabilityviewer-1.14-fabric0.2.7-1.5.jar](https://www.curseforge.com/minecraft/mc-mods/giselbaers-durability-viewer)
 - [Enchanted ToolTips: EnchantedToolTips-1.0.4.jar](https://www.curseforge.com/minecraft/mc-mods/enchanted-tooltips)
 - [project-223106: ender_compass-2.2.1.jar](https://www.curseforge.com/minecraft/mc-mods/project-223106)
+- [Extra Pieces Addon: ep-addon-1.0.0.jar](https://www.curseforge.com/minecraft/mc-mods/extra-pieces-addon)
 - [Extra Pieces: extrapieces-2.5.3.jar](https://www.curseforge.com/minecraft/mc-mods/extra-pieces)
 - [Fabric Controlling: fabriccontrolling-1.0.2.jar](https://www.curseforge.com/minecraft/mc-mods/fabric-controlling)
 - [FabricMagnet: FabricMagnet-1.14-1.0.1.jar](https://www.curseforge.com/minecraft/mc-mods/fabricmagnet)
@@ -72,7 +78,7 @@ Minecraft 1.14.4
 - [Hwyla: Hwyla-fabric-1.14.2-1.9.17-66.jar](https://www.curseforge.com/minecraft/mc-mods/hwyla)
 - [I Am Very Smart: i-am-very-smart-1.5.0+mc1.14.4.jar](https://www.curseforge.com/minecraft/mc-mods/i-am-very-smart)
 - [Inca: inca-1.0.5.jar](https://www.curseforge.com/minecraft/mc-mods/inca)
-- [Infinity Fix : infinityfix-1.0.4.jar](https://www.curseforge.com/minecraft/mc-mods/infinity-fix)
+- [Infinity Fix (Fabric): infinityfix-1.1.0.jar](https://www.curseforge.com/minecraft/mc-mods/infinity-fix)
 - [Informed Load: informedload-2.1.0-1.14.4.jar](https://www.curseforge.com/minecraft/mc-mods/informed-load-fabric)
 - [Inventory Sorting: InventorySorter-1.5.3.jar](https://www.curseforge.com/minecraft/mc-mods/inventory-sorting)
 - [Item Scroller: itemscroller-fabric-1.14.4-0.15.0-dev.20190720.190250.jar](https://www.curseforge.com/minecraft/mc-mods/item-scroller)
@@ -90,7 +96,7 @@ Minecraft 1.14.4
 - [Paper Doll: paperdoll-1.0.0.jar](https://www.curseforge.com/minecraft/mc-mods/paper-doll)
 - [Press To Walk: presstowalk-1.0.2.jar](https://www.curseforge.com/minecraft/mc-mods/press-to-walk)
 - [railboost (fabric): railboost-0.2.0.jar](https://www.curseforge.com/minecraft/mc-mods/railboost-fabric)
-- [RandomConfigs: randomconfigs-1.14.2-1.3.2.3.jar](https://www.curseforge.com/minecraft/mc-mods/randomconfigs)
+- [RandomConfigs: randomconfigs-1.14-1.3.3.0-fabric.jar](https://www.curseforge.com/minecraft/mc-mods/randomconfigs)
 - [Redstone Bits: redstone-bits-1.0.4+mc1.14.1.jar](https://www.curseforge.com/minecraft/mc-mods/redstone-bits)
 - [Redstone Tweaks: redstonetweaks-1.0.2.jar](https://www.curseforge.com/minecraft/mc-mods/redstone-tweaks)
 - [Reinforced Storage: reinstorage-1.1.2.jar](https://www.curseforge.com/minecraft/mc-mods/reinforced-storage)
@@ -131,5 +137,6 @@ Minecraft 1.14.4
 - [Accuratenetherportals: accuratenetherportals-1.0.0-patched.jar.disabled](https://www.curseforge.com/minecraft/mc-mods/accurate-nether-portals)
 - [Firstperson: FirstPersonMod-1.0.1-custom.jar.disabled](https://www.curseforge.com/minecraft/mc-mods/first-person-model)
 - [OptiFabric: optifabric-0.5.1.jar.disabled](https://www.curseforge.com/minecraft/mc-mods/optifabric)
+- Optifine_1.14.4_hd_u_f3.jar
 - [Presence Footsteps: PresenceFootsteps-1.14.4-r16.jar.disabled](https://www.curseforge.com/minecraft/mc-mods/presence-footsteps)
 - [Protection Renewal: protection_renewal-1.0.1.jar.disabled](https://www.curseforge.com/minecraft/mc-mods/protection-renewal)
