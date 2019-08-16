@@ -1,3 +1,28 @@
+**New**
+- **randomconfigs-1.14.2-1.3.2.3.jar** (randomconfigs-1.14.2-1.3.2.3.jar)
+- **Sound Reloader** (soundreloader-1.0.1.jar)
+
+**Removed**
+
+**Changed/Updated**
+- **Cloth Config v2** (config-2-0.5.2.jar -> config-2-0.5.3.jar)
+- **Fat Experience Orbs** (FatExperienceOrbs-0.0.2.jar -> FatExperienceOrbs-0.0.6.jar)
+- **Inventory Sorter** (InventorySorter-1.4.3.jar -> InventorySorter-1.5.3.jar)
+- **Leaf Decay** (leaf-decay-1.0.3.jar -> leaf-decay-1.0.4.jar)
+- **Light Overlay** (LightOverlay-3.3.1.jar -> LightOverlay-3.4.jar)
+- **Missing Bits** (Missing Bits-v1.14.4 Fabric b2.jar -> Missing Bits-v1.14.4 Fabric b3.jar)
+- **Mo'Enchantments** (MoEnchantments-1.5.9.jar -> MoEnchantments-1.5.9-custom.jar)
+- **Roughly Enough Items** (RoughlyEnoughItems-2.9.7+build.145.jar -> RoughlyEnoughItems-2.9.8+build.149.jar)
+- **Trees Do Not Float** (tdnf-1.5.0+build.49.jar -> tdnf-1.5.57+1.14.4.jar)
+- **Terrestria** (terrestria-1.0.8+build.21.jar -> terrestria-1.0.9+build.23.jar)
+- **Traverse** (traverse-2.0.6+build.21.jar -> traverse-2.0.7+build.22.jar)
+
+**Enabled/Disabled**
+- **Presence Footsteps** (PresenceFootsteps-1.14.4-r16.jar -> PresenceFootsteps-1.14.4-r16.jar.disabled)
+- **Protection Renewal** (protection_renewal-1.0.1.jar -> protection_renewal-1.0.1.jar.disabled)
+
+***
+
 **Loader**
 Minecraft 1.14.4
 [Fabric Loader 0.4.8+build.159](https://fabricmc.net)
