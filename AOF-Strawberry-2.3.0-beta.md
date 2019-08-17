@@ -112,8 +112,3 @@ Minecraft 1.14.4
 - [Presence Footsteps: PresenceFootsteps-1.14.4-r16.jar.disabled](https://www.curseforge.com/minecraft/mc-mods/presence-footsteps) (Client)
 - [Protection Renewal: protection_renewal-1.0.1.jar.disabled](https://www.curseforge.com/minecraft/mc-mods/protection-renewal) (Client+Server)
 
-Note: 
-
-If you enable disabled mods in your client, and the mod is listed as (Client+Server), then the mod has to also be enabled in the server. Official AOF servers will have the mods disabled by default.
-
-Mods listed as (Client) can be safely enabled only on the client.
