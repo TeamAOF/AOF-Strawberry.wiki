@@ -1,6 +1,6 @@
 **Loader**
-Minecraft 1.14.4
-[Fabric Loader 0.6.1+build.164](https://fabricmc.net)
+- Minecraft 1.14.4
+- [Fabric Loader 0.6.1+build.164](https://fabricmc.net)
 
 **Mods**
 - [Accurate Block Placement: accurate-block-placement-1.0.3.jar](https://www.curseforge.com/minecraft/mc-mods/accurate-block-placement)
