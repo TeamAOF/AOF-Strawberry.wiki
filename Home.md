@@ -1,4 +1,4 @@
-AOF Strawberry
+\*\*AOF Strawberry\*\*
 
 A Vanilla+ Fabric modpack
 
