@@ -1,3 +1,46 @@
+# AOF: Strawberry 1.16.1 3.2.0
+
+**New**
+- [Cave Biomes:](https://www.curseforge.com/minecraft/mc-mods/cave-biomes) cavebiomes-0.2.4.jar  
+- [Enchantable Horse Armor:](https://www.curseforge.com/minecraft/mc-mods/enchantable-horse-armor) enchantablehorsearmor-1.0a.jar  
+- [Extra Pieces:](https://www.curseforge.com/minecraft/mc-mods/extra-pieces) extrapieces-2.9.0+1.16.1.jar  
+- [Fermion:](https://www.curseforge.com/minecraft/mc-mods/fermion) fermion-mc116-2.3.196.jar  
+- [Portal Tags:](https://www.curseforge.com/minecraft/mc-mods/portal-tags) portaltags-1.0.0+1.16.1.jar  
+- [Snowdrift:](https://www.curseforge.com/minecraft/mc-mods/snowdrift) snowdrift-1.1.0-1.16.1.jar  
+- [Trinkets:](https://www.curseforge.com/minecraft/mc-mods/trinkets-fabric) trinkets-2.6.3.jar  
+- [Wolves With Armor:](https://www.curseforge.com/minecraft/mc-mods/wolves-with-armor) wolves-with-armor-1.5.1-1.16.1.jar  
+- [XLPackets:](https://www.curseforge.com/minecraft/mc-mods/xl-packets-fabric) xlpackets-1.1.jar  
+  
+**Removed**  
+- [NonCorrelatedExtras:](https://www.curseforge.com/minecraft/mc-mods/noncorrelatedextras) noncorrelatedextras-0.3.2+1.16.jar  
+- [Window Wonders:](https://www.curseforge.com/minecraft/mc-mods/winwonders) winwonders-0.1.2.jar  
+  
+**Updated**  
+- [Beenfo:](https://www.curseforge.com/minecraft/mc-mods/beenfo) (beenfo-1.16-fabric0.13.1-1.1.jar -> beenfo-1.16-fabric0.13.1-1.1.1.jar)  
+- [Better Wandering Trader:](https://www.curseforge.com/minecraft/mc-mods/better-wandering-traders) (better-wandering-trader-1.4.0.jar -> better-wandering-trader-1.4.1.jar)  
+- [BetterThanMending:](https://www.curseforge.com/minecraft/mc-mods/better-than-mending) (betterthanmending-1.1.1b.jar -> betterthanmending-1.2.0.jar)  
+- [Canvas Renderer:](https://www.curseforge.com/minecraft/mc-mods/canvas-renderer) (canvas-mc116-1.0.867.jar -> canvas-mc116-1.0.871.jar)  
+- [Connected Block Textures:](https://www.curseforge.com/minecraft/mc-mods/connected-block-textures) (connected-block-textures-0.1.0+1.16.jar -> connected-block-textures-0.1.1+1.16.jar)  
+- [Dark Loading Screen:](https://www.curseforge.com/minecraft/mc-mods/dark-loading-screen) (dark-loading-screen-1.3.2.jar -> dark-loading-screen-1.4.0.jar)  
+- [Giselbaers Durability Viewer:](https://www.curseforge.com/minecraft/mc-mods/giselbaers-durability-viewer) (durabilityviewer-1.16-fabric0.13.1-1.7.2.jar -> durabilityviewer-1.16-fabric0.13.1-1.8.1.jar)  
+- [Earth2Java:](https://www.curseforge.com/minecraft/mc-mods/earth2java-fabric) (Earth2Java-1.0.1+1.16.1.jar -> Earth2Java-1.1.0+1.16.1.jar)  
+- [Ecotones:](https://www.curseforge.com/minecraft/mc-mods/ecotones) (ecotones-0.4.4.jar -> ecotones-0.5.1.jar)  
+- [Fabric API:](https://www.curseforge.com/minecraft/mc-mods/fabric-api) (fabric-api-0.16.0+build.384-1.16.1.jar -> fabric-api-0.16.2+build.385-1.16.1.jar)  
+- [Illuminations:](https://www.curseforge.com/minecraft/mc-mods/illuminations) (illuminations-1.0.1.1.jar -> illuminations-1.0.3.jar)  
+- [Just Map Unlimited:](https://www.curseforge.com/minecraft/mc-mods/just-map-unlimited) (justmap-1.1.97-1.16.1-unlimited.jar -> justmap-1.2.1-1.16.1-unlimited.jar)  
+- [Player Mini-Me (Paper Doll):](https://www.curseforge.com/minecraft/mc-mods/player-mini-me) (paperdoll-1.0.4.jar -> paperdoll-1.0.4.jar)  
+- [Plant In A Jar:](https://www.curseforge.com/minecraft/mc-mods/plant-in-a-jar) (plantinajar-1.3.0+1.16.1.jar -> plantinajar-1.5.0+1.16.1.jar)  
+- [Polymorph:](https://www.curseforge.com/minecraft/mc-mods/polymorph-fabric) (polymorph-fabric-0.0.2-1.16.1.jar -> polymorph-fabric-0.0.4-1.16.1.jar)  
+- [Repurposed Structures:](https://www.curseforge.com/minecraft/mc-mods/repurposed-structures-fabric) (repurposed_structures-1.3.2.jar -> repurposed_structures-1.4.0.jar)  
+- [Roughly Enough Items:](https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items) (RoughlyEnoughItems-4.10.3.jar -> RoughlyEnoughItems-4.10.4.jar)  
+- [slotlink:](https://www.curseforge.com/minecraft/mc-mods/slotlink) (slotlink-0.3.6+minecraft-1.16.1.jar -> slotlink-1.0.3+minecraft-1.16.1.jar)  
+- [Soaring Clouds:](https://www.curseforge.com/minecraft/mc-mods/soaring-clouds) (soaring-clouds-1.1.0-1.16.jar -> soaring-clouds-1.2.0-1.16.jar)  
+- [Vanilla Hammers:](https://www.curseforge.com/minecraft/mc-mods/vanilla-hammers) (vanilla-hammers-2.0.1-1.16.1.jar -> vanilla-hammers-2.0.3-1.16.1.jar)  
+- [VanillaDeathChest:](https://www.curseforge.com/minecraft/mc-mods/vanilladeathchest-fabric) (vanilladeathchest-1.16.1-1.11.0.4-fabric.jar -> vanilladeathchest-1.16.1-1.11.0.5-fabric.jar)  
+   
+  
+***
+
 # AOF: Strawberry 1.16.1 3.1.0
 
 **New**
