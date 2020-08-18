@@ -1,3 +1,49 @@
+# AOF: Strawberry 1.16.1 3.3.0
+
+**New**
+- [Always Drop Loot:](https://www.curseforge.com/minecraft/mc-mods/always-drop-loot) always-drop-loot-4.0.0+mc1.15.2-custom.jar  
+- [cAn i MiNe thIS bLOCk?:](https://www.curseforge.com/minecraft/mc-mods/can-i-mine-this-block) can-i-mine-this-block-1.0.2.jar  
+- [Chains Link:](https://www.curseforge.com/minecraft/mc-mods/chains-link) chains-link-1.1.1.jar  
+- [Cloth Config v4:](https://www.curseforge.com/minecraft/mc-mods/cloth-config) config-2-4.7.0-unstable.jar  
+- [Inca:](https://www.curseforge.com/minecraft/mc-mods/inca) inca-1.2.2.jar  
+- [Item Model Fix:](https://www.curseforge.com/minecraft/mc-mods/item-model-fix) item-model-fix-0.1.1.jar  
+- [Item Scroller:](https://www.curseforge.com/minecraft/mc-mods/item-scroller) itemscroller-fabric-1.16.1-0.15.0-dev.20200630.022843.jar  
+- [MaLiLib:](https://www.curseforge.com/minecraft/mc-mods/malilib) malilib-fabric-1.16.1-0.10.0-dev.21+arne.1.jar  
+- [Fixes mc-144761:](https://www.curseforge.com/minecraft/mc-mods/mc-144761-fix) mc144761-1.0.0.jar  
+- [Shut Up Console:](https://www.curseforge.com/minecraft/mc-mods/shut-up-console) shutupconsole-1.1.jar  
+- [World Stripper:](https://www.curseforge.com/minecraft/mc-mods/world-stripper-fabric) World-Stripper-1.0.1-1.16.1.jar.disabled  
+- [Wrench Anything:](https://www.curseforge.com/minecraft/mc-mods/wrench-anything-fabric) wrenchanything-1.2.2+20w19a.jar  
+  
+**Removed**  
+  
+**Updated**  
+- [Aquarius:](https://www.curseforge.com/minecraft/mc-mods/aquarius) (aquarius-1.16.1-ACRO1.0.1.jar -> aquarius-1.0.2.jar)  
+- [Autofish:](https://www.curseforge.com/minecraft/mc-mods/autofish) (Autofish-0.8.6-fabric-mc1.16.jar -> Autofish-0.9.0-fabric-mc1.16.2.jar)  
+- [Block Meter:](https://www.curseforge.com/minecraft/mc-mods/blockmeterfabric) (blockmeter-1.16-fabric0.13.1-1.4.3.jar -> blockmeter-1.16.1-fabric0.14.1-1.4.4.jar)  
+- [Connected Block Textures:](https://www.curseforge.com/minecraft/mc-mods/connected-block-textures) (connected-block-textures-0.1.1+1.16.jar -> connected-block-textures-0.1.2+1.16.jar)  
+- [Dark Loading Screen:](https://www.curseforge.com/minecraft/mc-mods/dark-loading-screen) (dark-loading-screen-1.4.0.jar -> dark-loading-screen-1.4.3.jar)  
+- [Don't Drop It!:](https://www.curseforge.com/minecraft/mc-mods/dont-drop-it) (dontdropit-1.2.2+1.16.jar -> dontdropit-1.3.1+1.16.jar)  
+- [Fabric API:](https://www.curseforge.com/minecraft/mc-mods/fabric-api) (fabric-api-0.16.2+build.385-1.16.1.jar -> fabric-api-0.17.0+build.386-1.16.1.jar)  
+- [FastFurnace:](https://www.curseforge.com/minecraft/mc-mods/fast-furnace-for-fabric) (fastfurnace-2.2.jar -> fastfurnace-2.3.jar)  
+- [Horse Stats Vanilla:](https://www.curseforge.com/minecraft/mc-mods/horsestatsvanilla) (horse-stats-vanilla-2.0.1.jar -> horse-stats-vanilla-3.0.0_MIN_MAX.jar)  
+- [Illuminations:](https://www.curseforge.com/minecraft/mc-mods/illuminations) (illuminations-1.0.3.jar -> illuminations-1.0.5.jar)  
+- [Inventory Sorter:](https://www.curseforge.com/minecraft/mc-mods/inventory-sorting) (InventorySorter-1.7.0-1.16.jar -> InventorySorter-1.7.1-1.16.jar)  
+- [Jumploader:](https://www.curseforge.com/minecraft/mc-mods/jumploader) (jumploader-2.0.0.jar -> jumploader-2.0.1.jar)  
+- [Just Map Unlimited:](https://www.curseforge.com/minecraft/mc-mods/just-map-unlimited) (justmap-1.2.1-1.16.1-unlimited.jar -> justmap-1.2.5-1.16.1-unlimited.jar)  
+- [Light Overlay:](https://www.curseforge.com/minecraft/mc-mods/light-overlay) (light-overlay-5.4.1.jar -> light-overlay-5.4.2.jar)  
+- [Player Mini-Me (Paper Doll):](https://www.curseforge.com/minecraft/mc-mods/player-mini-me) (paperdoll-1.0.4.jar -> paperdoll-1.0.5.jar)  
+- [Plant In A Jar:](https://www.curseforge.com/minecraft/mc-mods/plant-in-a-jar) (plantinajar-1.5.0+1.16.1.jar -> plantinajar-1.7.0+1.16.1.jar)  
+- [Repurposed Structures:](https://www.curseforge.com/minecraft/mc-mods/repurposed-structures-fabric) (repurposed_structures-1.4.0.jar -> repurposed_structures-1.4.6.jar)  
+- [Roughly Enough Items:](https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items) (RoughlyEnoughItems-4.10.4.jar -> RoughlyEnoughItems-4.12.0.jar)  
+- [RPGStats:](https://www.curseforge.com/minecraft/mc-mods/rpgstats) (rpgstats-2.1.0+1.16.1.jar -> rpgstats-2.1.2+1.16.1.jar)  
+- [slotlink:](https://www.curseforge.com/minecraft/mc-mods/slotlink) (slotlink-1.0.3+minecraft-1.16.1.jar -> slotlink-1.1.5+minecraft-1.16.1.jar)  
+- [Speed Trading:](https://www.curseforge.com/minecraft/mc-mods/speed-trading) (speedtrading-1.0.1+1.16.jar -> speedtrading-1.1.0+1.16.jar)  
+- [Trinkets:](https://www.curseforge.com/minecraft/mc-mods/trinkets-fabric) (trinkets-2.6.3.jar -> trinkets-2.6.4.jar)  
+- [Vanilla Hammers:](https://www.curseforge.com/minecraft/mc-mods/vanilla-hammers) (vanilla-hammers-2.0.3-1.16.1.jar -> vanilla-hammers-2.0.4-1.16.1.jar)  
+  
+
+***
+
 # AOF: Strawberry 1.16.1 3.2.0
 
 **New**
