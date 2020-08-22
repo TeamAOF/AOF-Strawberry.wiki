@@ -1,3 +1,18 @@
+# AOF: Strawberry 1.16.1 3.4.0
+
+**New**
+- [Fabric Chunk Pregenerator:](https://www.curseforge.com/minecraft/mc-mods/chunk-pregenerator-fabric) fabric-chunkpregen-0.2.2.jar  
+  
+**Removed**  
+- [Cloth Config v4:](https://www.curseforge.com/minecraft/mc-mods/thaumcraft) config-2-4.7.0-unstable.jar  
+  
+**Updated**  
+- [Autofish:](https://www.curseforge.com/minecraft/mc-mods/autofish) (Autofish-0.9.0-fabric-mc1.16.2.jar -> Autofish-0.9.0-fabric-mc1.16.jar)  
+- [Dark Loading Screen:](https://www.curseforge.com/minecraft/mc-mods/dark-loading-screen) (dark-loading-screen-1.4.3.jar -> dark-loading-screen-1.4.4.jar)  
+- [slotlink:](https://www.curseforge.com/minecraft/mc-mods/slotlink) (slotlink-1.1.5+minecraft-1.16.1.jar -> slotlink-1.1.6+minecraft-1.16.1.jar)  
+- [TinyTweaks:](https://www.curseforge.com/minecraft/mc-mods/tinytweaks) (tinytweaks-1.0.11.jar -> tinytweaks-1.0.11-patch+1.jar)  
+
+***
 # AOF: Strawberry 1.16.1 3.3.0
 
 **New**
